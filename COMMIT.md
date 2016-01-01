@@ -3,13 +3,21 @@ Efetuar o commit é salvar a última versão do projeto no seu repositório loca
 
 ### REALIZANDO O COMMIT
 - Abra o Cmder e vá até o diretório do projeto.
-- Realize o commit, digite:
+- Você pode propor mudanças (adicioná-las ao Index) usando:
+```sh
+git add <arquivo>
+```
+ ou
+```sh
+git add *
+```
+- Para realmente confirmar estas mudanças (isto é, fazer um commit), digite:
 ```sh
 git commit -m "Adicione os comentários aqui"
 ```
+> **Sempre comentar os commits com as alterações realizadas**.
 
-**IMPORTANTE SEMPRE COMENTAR O COMMIT**, com as alterações realizadas.
 
-Pronto, seu repositório local estará salvo com o projeto mais atualizado.
+Agora o arquivo é enviado para o HEAD, mas ainda não para o repositório remoto.
 
-**OBS:** Porém o projeto da nuvem não terá a mesma versão atualizada como você, para poder atualizar o projeto na nuvem e deixar todas as suas modificações disponíveis para a equipe no Github você deve realizar o PUSH para a nuvem.
+**OBS:** Para poder atualizar o repositório remoto(nuvem) e deixar todas as suas modificações disponíveis para a equipe no Github você deve realizar o PUSH..
