@@ -17,7 +17,4 @@ git commit -m "Adicione os comentários aqui"
 ```
 > **Sempre comentar os commits com as alterações realizadas**.
 
-
-Agora o arquivo é enviado para o HEAD, mas ainda não para o repositório remoto.
-
-**OBS:** Para poder atualizar o repositório remoto(nuvem) e deixar todas as suas modificações disponíveis para a equipe no Github você deve realizar o PUSH..
+Agora o arquivo é enviado para o HEAD, mas ainda não para o repositório remoto, para poder atualizar o repositório remoto(nuvem) e deixar todas as suas modificações disponíveis no Github você deve realizar o PUSH.
