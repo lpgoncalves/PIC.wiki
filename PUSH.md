@@ -5,6 +5,7 @@ Importante efetuar o push para poder atualizar o repositório remoto com as alte
 ###ENVIANDO ALTERAÇÕES PARA REPOSITÓRIO REMOTO.
 Para enviar estas alterações que estão no HEAD da sua cópia de trabalho local ao seu repositório remoto, faça:
 - Abra o Cmder.
+- Vá até seu repositório local.
 - Digite o comando de push:
 ```sh
 git push origin master
