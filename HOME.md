@@ -1,4 +1,6 @@
 #Wiki PIC
+
+![Alt Image](https://www.git-tower.com/learn/content/01-git/01-ebook/01-command-line/04-remote-repositories/01-introduction/basic-remote-workflow.png)
 ### Bem vindo a Wiki do projeto,
 Aqui você encontrará informações atualizadas sobre o projeto e também os padrões de desenvolvimento utilizados.
 A Wiki será dividida em sessões para facilitar o acesso a informação desejada.
