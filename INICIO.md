@@ -10,6 +10,8 @@ A Wiki será dividida em sessões para facilitar o acesso a informação desejad
 
 [COMMIT](https://github.com/lpgoncalves/PIC/wiki/COMMIT)
 
+[NOMEANDO VARIÁVEIS & ETC](https://github.com/lpgoncalves/PIC/wiki/NOMEANDO-VARI%C3%81VEIS-&-ETC)
+
 [PULL, MERGE & CONFLITOS](https://github.com/lpgoncalves/PIC/wiki/PULL,-MERGE-&-CONFLITOS)
 
 [PUSH](https://github.com/lpgoncalves/PIC/wiki/PUSH)
